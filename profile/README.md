@@ -5,7 +5,7 @@ Flaky test detection, trend analytics, and artifacts on every failure — self-h
 
 [spechive.dev](https://spechive.dev) · [Try SpecHive Cloud](https://app.spechive.dev) · [Documentation](https://spechive.dev/docs) · [Discussions](https://github.com/orgs/SpecHive/discussions)
 
-![SpecHive Dashboard](https://spechive.dev/images/dashboard-overview.png)
+![SpecHive Dashboard](https://spechive.dev/_astro/dashboard-overview.BkGss-YI_Z1sOwPg.webp)
 
 ## What is SpecHive?
 
